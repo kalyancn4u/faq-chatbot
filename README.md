@@ -290,6 +290,7 @@ app/
   ui/                     chat + admin pages                       (Phase 6)
 data/                     sample FAQs, SQLite db, FAISS indexes
 docs/                     CHANNELS.md + walkthrough/ (full code walk-through)
+papers/                   six-paper LLM-for-chatbots suite + overview
 scripts/                  initialize_database / import_faqs / rebuild_index
 tests/                    pytest suite                             (Phase 7)
 ```
@@ -299,6 +300,15 @@ tests/                    pytest suite                             (Phase 7)
 ```bash
 pytest
 ```
+
+## Research & papers
+
+- [papers/](papers/README.md) — *Choosing and Implementing Large Language Models for Chatbots*:
+  a six-part practitioner's suite (v1.0, December 2026) covering the vocabulary, per-chatbot-type
+  model comparisons (RAG, conversational, customer support, code assistant, edge/on-device),
+  runnable implementation patterns, TCO and throughput engineering, and an evaluation protocol.
+  See the [papers overview](papers/README.md) for a summary of each paper and links to them.
+  Background research for the roadmap's later local-LLM + RAG direction.
 
 ## Project docs
 
